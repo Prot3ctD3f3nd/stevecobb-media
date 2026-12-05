@@ -56,11 +56,26 @@ Topics frequently covered include cybersecurity strategy, threat intelligence, e
   **Description**: First-person account of attending BSides Las Vegas, Black Hat, and DEF CON in 2026, including what was consistent across the three events and why AI had become “the weather” rather than a single track.  
   [Cyber Santa / Substack](https://cybersanta.substack.com/p/i-love-hacker-summer-camp-i-also)
 
+- **Understanding CTEM vs EASM vs BAS: A practical guide for your vulnerability program**  
+  **Type**: Bylined practitioner guide  
+  **Published**: August 5, 2026  
+  **Description**: Guide on Zafran's resources page explaining how CTEM, EASM, BAS, and AEV fit a vulnerability program. CTEM is an operating model rather than a product. The piece covers where EASM and BAS/AEV strengthen specific stages, who typically owns each capability, and how to sequence them so teams do not buy out of order.  
+  [Zafran guide](https://www.zafran.io/resources/understanding-ctem-vs-easm-vs-bas-a-practical-guide-for-your-vulnerability-program)  
+
 - **The Field CISO Sellout Myth, and the 6 Questions That Disprove It**  
   **Type**: Bylined essay  
   **Published**: July 20, 2026  
   **Description**: Practitioners’ case for the Field CISO role, the stigma around leaving an operator seat, and a six-question rubric for vetting whether a vendor-side role is still honest work.  
   [Cyber Santa / Substack](https://cybersanta.substack.com/p/the-field-ciso-sellout-myth-and-the)
+
+- **Standard Trust Portal Guidance for Third Party Risk Management (TPRM)**  
+  **Type**: Industry guidance (contributor)  
+  **Published**: May 4, 2026 (Edition 1 draft opened for comment); v2, September 2026  
+  **Description**: Contributor through SecurityScorecard's work on TPRA's TPRM Service Provider Advisory Council. Official TPRA pages credit contributing organizations, including SecurityScorecard, not individual authors. SecurityScorecard publicly acknowledged Steve's direct contributions as CISO.  
+  [Trust Portal guidance](https://www.tprassociation.org/trust-portal)  
+  [v2 announcement](https://www.tprassociation.org/post/trust-portal)  
+  [TPRA press release](https://www.tprassociation.org/press-media/tpra-and-industry-leaders-unite-to-launch-the-standard-trust-portal-guidance)  
+  [SecurityScorecard acknowledgment](https://www.linkedin.com/posts/security-scorecard_ciso-cybersecurity-vendorriskmanagement-activity-7457509821701988352-SQgP)  
 
 - **Hackers are stealing high-value cargo shipments across North America, FBI warns**  
   **Featured Quote**: Steve Cobb, then CISO at SecurityScorecard, on cyber-enabled cargo theft and vendor identity as an active security control  
@@ -238,9 +253,10 @@ Topics frequently covered include cybersecurity strategy, threat intelligence, e
 
 - **Practical AI for Vulnerability Management Teams**  
   **Type**: Webinar  
-  **Published/Hosted**: On demand  
-  **Description**: Presented with Molly Small of Zafran on practical AI use cases for VM teams — reporting and analysis, asset discovery, remediation workflows, and where human approval should stay in the loop on agentic remediation.  
-  [Webinar](https://go.zafran.io/ai-use-cases-for-vulnerability-management)
+  **Published/Hosted**: September 10, 2026, 1:00 PM ET (now on demand)  
+  **Description**: Presented with Molly Small of Zafran on practical AI use cases for VM teams, including reporting and analysis, asset discovery, remediation workflows, and where human approval should stay in the loop on agentic remediation.  
+  [Webinar](https://go.zafran.io/ai-use-cases-for-vulnerability-management)  
+  [Recording page](https://go.zafran.io/webinar-recording-ai-for-vulnerability-teams)  
 
 - **BOD 26-04: The Directive Your Board and Auditors Will Ask About**  
   **Type**: Webinar  
@@ -276,17 +292,19 @@ Topics frequently covered include cybersecurity strategy, threat intelligence, e
 
 - **THREATCON1 – Break the Chain: Cutting Exploit Paths at AI Speed, Before the Patch**  
   **Event**: VulnCheck THREATCON1, Reston, VA  
-  **Published**: October 6, 2026  
-  **Description**: One of two staged sessions at THREATCON1 (October 5–7). Covered attack chains and how defenders can use compensating controls to cut exploitable paths at AI speed, rather than treating each CVE in isolation. The public speaker page left the title field blank; the title here is the one used in his recap and in VulnCheck and attendee posts.  
-  [THREATCON1](https://www.threatcon1.org/)  
-  [Speaker page](https://www.threatcon1.org/speakers/steve-cobb)
+  **Published**: October 6, 2026, 5:00-5:45 PM ET (Session 8, Premier Sponsor Showcase)  
+  **Description**: Session on attack chains and why single-CVE severity is the wrong unit of decision once AI makes chaining cheap at scale, and how defenders can cut exploitable paths with compensating controls they already run, rather than waiting on a patch cycle.  
+  [Session recording](https://www.threatcon1.org/presentations-videos/break-the-chain-cutting-exploit-paths-at-ai-speed-before-the-patch)  
+  [YouTube](https://www.youtube.com/watch?v=7TDzaBkomzk)  
+  [Agenda](https://www.threatcon1.org/agenda)  
 
-- **THREATCON1 – Second Session**  
+- **THREATCON1 – DifyTap: Silently Wiretapping Multi-Tenant AI**  
   **Event**: VulnCheck THREATCON1, Reston, VA  
-  **Published**: October 6, 2026  
-  **Description**: Second staged session at THREATCON1 (October 5–7). Steve posted that he was speaking twice that day. The official speaker page does not publish a title for this session.  
-  [THREATCON1](https://www.threatcon1.org/)  
-  [Speaker page](https://www.threatcon1.org/speakers/steve-cobb)
+  **Published**: October 6, 2026, 1:50-2:20 PM ET (Session 4)  
+  **Description**: Presented a session on DifyTap, covering four vulnerabilities in the Dify AI / LLMOps platform, including two critical flaws and two requiring no authentication, and how those findings could expose enterprise documents, enable unauthorized prompt extraction, and silently intercept live AI conversations across tenants.  
+  [Session recording](https://www.threatcon1.org/presentations-videos/difytap-silently-wiretapping-multi-tenant-ai)  
+  [YouTube](https://www.youtube.com/watch?v=bgCzjaQ0TnM)  
+  [Agenda](https://www.threatcon1.org/agenda)  
 
 - **Cybersecurity Awareness Month briefing for a health-insurance customer**  
   **Event**: Private customer event  
