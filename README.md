@@ -180,6 +180,12 @@ Topics frequently covered include cybersecurity strategy, threat intelligence, e
 
 ## 🎙️Podcasts
 
+- **Phishing for Answers – When Everyone Can Build**  
+  **Type**: Podcast episode / live conversation (guest)  
+  **Published**: November 23, 2026, 1:00 PM ET  
+  **Description**: Guest with host Joshua Crumbaugh (CEO, PhishFirewall) on the human side of AI-assisted software development: citizen developers and vibe coding, what a convincing demo leaves untested, and who owns security review, data access, and ongoing ownership when anyone can build an app.  
+  [Watch on PhishFirewall's LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521690114499059712/)
+
 - **Zafran’s Sanaz Yashar: Security Needs a Defensive Coordinator**  
   **Type**: Podcast episode (co-host)  
   **Published**: November 12, 2026  
