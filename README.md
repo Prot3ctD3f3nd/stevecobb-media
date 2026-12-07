@@ -44,6 +44,12 @@ Topics frequently covered include cybersecurity strategy, threat intelligence, e
 
 ## 📰 Articles & Publications
 
+- **Calm in the Transition to Post-Quantum Cryptography**  
+  **Type**: Industry statement (signatory)  
+  **Published**: December 6, 2026  
+  **Description**: Signatory to the Cloud Security Alliance CISO community's open letter on post-quantum cryptography. The letter urges organizations to start PQC inventory, assessment, and change-management planning now, to require evidence of PQC migration from critical vendors, and to build cryptographic agility. It is listed as "Steve Cobb, Field CISO, Zafran Security"; signatories represent only themselves, not their employers.  
+  [Cloud Security Alliance statement](https://cloudsecurityalliance.org/pqc-cisos)
+
 - **The Only One Who Told a Human Was a College Student**  
   **Type**: Bylined essay  
   **Published**: September 8, 2026  
@@ -179,6 +185,12 @@ Topics frequently covered include cybersecurity strategy, threat intelligence, e
   [SecurityScorecard Blog](https://securityscorecard.com/blog/securityscorecard-ciso-steve-cobb-on-cbs-secret-service-takes-down-sim-farm-threat-near-unga/)
 
 ## 🎙️Podcasts
+
+- **Zafran’s Ben Seri: AI Is the Biggest Change Cybersecurity Has Ever Seen**  
+  **Type**: Podcast episode (co-host)  
+  **Published**: December 6, 2026  
+  **Description**: Co-hosted episode 6 of Responsible Disclosure with Nathan Rollings, featuring Zafran co-founder and CTO Ben Seri on what AI means for vulnerabilities: opening up the CVE process as frontier models find more bugs, protecting OT assets that will never get a patch, and why the security operator of the future manages agents instead of consoles.  
+  [Episode](https://www.zafran.io/podcast/zafrans-ben-seri-ai-is-the-biggest-change-cybersecurity-has-ever-seen)
 
 - **Phishing for Answers – When Everyone Can Build**  
   **Type**: Podcast episode / live conversation (guest)  
